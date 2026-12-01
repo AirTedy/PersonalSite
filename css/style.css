@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0fdf4;
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Навигация */
+header {
+    background-color: #064e3b;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+nav a:hover, nav a.active {
+    background-color: #10b981;
+}
+
+/* Основен контейнер */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #d1fae5;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #064e3b;
+    margin-bottom: 15px;
+}
+
+/* Начална страница*/
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile-card img {
+    width: 150px;
+    height: 220px;
+    min-width: 200px;
+    min-height: 220px;
+    object-fit: cover;
+    object-position: center 40%;
+    border-radius: 50%;
+    border: 4px solid #10b981;
+}
+
+.profile-info p {
+    margin-bottom: 10px;
+}
+
+/* Галерия */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #d1fae5;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: translateY(-5px);
+}
+
+/*Коментари и Контакти*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #10b981;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+button:hover {
+    background-color: #059669;
+}
+
+/* Списък с коментари */
+.comment-item {
+    background-color: #f8fafc;
+    border: 1px solid #d1fae5;
+    border-left: 4px solid #10b981;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.comment-header strong {
+    color: #064e3b;
+    font-size: 16px;
+}
+
+/* Линк имейл адреса */
+main a {
+    color: #059669;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: auto;
+    background-color: #064e3b;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+@media (max-width: 650px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личен сайт - Контакти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="gallery.html">Галерия</a></li>
+            <li><a href="comments.html">Коментари</a></li>
+            <li><a href="contact.html" class="active">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <h1>Контакти</h1>
+        <p style="margin-bottom: 15px;">
+            Можете да ми пишете директно на: 
+            <a href="mailto:teodor15yordanov@gmail.com">teodor15yordanov@gmail.com</a>
+        </p>
+
+        <form id="contactForm">
+            <input type="text" id="contactName" placeholder="Вашето име" required>
+            <input type="email" id="contactEmail" placeholder="Вашият имейл" required>
+            <textarea id="contactMessage" rows="5" placeholder="Вашето съобщение..." required></textarea>
+            <button type="submit">Изпрати съобщение</button>
+        </form>
+
+        <p id="contactStatus" style="color: #16a34a; font-weight: bold;"></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Теодор Йорданов. Всички права запазени.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
